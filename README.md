@@ -18,7 +18,7 @@ No separate images, fonts, JavaScript libraries, or build tools are needed. The 
 3. Open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose the publishing branch and the `/ (root)` folder, then save.
 4. Wait for GitHub Pages to publish and open the URL shown in the Pages settings.
 
-For a GitHub user site at `https://USERNAME.github.io/`, the repository is typically named `USERNAME.github.io`. A project repository uses a URL that also contains the repository name. Make sure you are uploading to the intended repository; publishing this page in an existing site may replace its current home page.
+For a GitHub user site at `https://amazegogame.github.io/`, the repository is typically named `USERNAME.github.io`. A project repository uses a URL that also contains the repository name. Make sure you are uploading to the intended repository; publishing this page in an existing site may replace its current home page.
 
 ## Editing
 
