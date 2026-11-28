@@ -1,4 +1,4 @@
-# Amaze Go — Arrow Puzzle Guide
+# Amaze Go - Arrow Puzzle Guide
 
 A responsive, single-page guide to Amaze Go, the browser-based arrow puzzle. It introduces the game, explains the basics, shares tips, and links to the official website.
 
